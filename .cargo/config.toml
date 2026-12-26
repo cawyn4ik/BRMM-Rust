@@ -1,0 +1,4 @@
+# Keep the GNU build on the same linker for tests and packaged binaries.
+[target.x86_64-pc-windows-gnu]
+linker = "rust-lld"
+rustflags = ["-C", "linker-flavor=ld.lld"]

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>BRMM · Brick Rigs</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>/*STYLE*/</style>
+</head>
+<body>
+<aside>
+  <div id="brand" aria-label="BRMM">
+    <svg viewBox="0 0 40 40" width="40" height="40" aria-hidden="true">
+      <path fill="#c2fa62" d="M20 1 39 10.8 20 20 1 10.8Z"/>
+      <path fill="#83b836" d="M1 14.6 18 23v15L1 29.4Z"/>
+      <path fill="#afe74e" d="M22 23 39 14.6v14.8L22 38Z"/>
+      <path fill="#131813" opacity=".5" d="m13.7 10.6 6.3-3.2 6.3 3.2-6.3 3.1Z"/>
+    </svg>BRMM
+  </div>
+  <nav id="nav"></nav>
+  <div id="recent"></div>
+  <div id="bottom"></div>
+</aside>
+<main>
+  <header>
+    <div id="title"></div>
+    <label class="search"><span id="searchIcon"></span>
+      <input id="search" type="search" autocomplete="off" placeholder="Поиск в каталоге" aria-label="Поиск в каталоге">
+      <kbd>Ctrl K</kbd>
+    </label>
+    <div id="refresh"></div>
+  </header>
+  <div id="scroll"><div id="content"></div></div>
+</main>
+<dialog id="modal" aria-labelledby="dialogTitle"></dialog>
+<div id="progress" role="status" hidden></div>
+<div id="notice" role="status" hidden></div>
+<script>/*SCRIPT*/</script>
+</body>
+</html>
